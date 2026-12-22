@@ -17,3 +17,4 @@ log : juste, l'historique des commits.
 
 merge : il fusionne une autre branche dans celle où tu es.
 
+Une pull request sert a faire relire avant de fusionner
